@@ -1,0 +1,19 @@
+body {
+  font-family: lato "sans serif";
+}
+
+.box {
+  background-color: lightblue;
+  width: 500px;
+  border: 20px dotted green;
+  padding: 10px;
+  margin: 60px;
+}
+
+.meindiv {
+  background-color: lightcoral;
+  width: 50%;
+  border: 20px double gold;
+  padding: 20px;
+  margin: 100px;
+}

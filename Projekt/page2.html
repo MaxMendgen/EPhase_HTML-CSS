@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meine Entwicklung von Spielen</title>
+    <link rel="stylesheet" href="style/style.css" />
+    <meta name="version" content="0.4" />
+  </head>
+
+  <body>
+    <header>
+      <h1 style="float: left">Meine Entwicklung von Spielen</h1>
+      <img id="logo" src="media/M9.png" width="50px" />
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Einführung</a></li>
+        <li><a href="page1.html">Planung und Ideenentwicklung</a></li>
+        <li><a class="current" aria-current="page">Entwicklungsprozess</a></li>
+        <li><a href="page3.html">Veröffentlichung</a></li>
+        <li><a href="page4.html">Game Jams</a></li>
+        <li><a href="sources.html" style="float: right">Quellen</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <h1>Entwicklungsprozess</h1>
+      <p>
+        Jetzt ist die Frage:
+        <strong>Womit möchte ich mein Spiel erstellen?</strong>
+      </p>
+      <p>
+        Es gibt viele Möglichkeiten, jedoch habe ich bisher am meisten den
+        <a
+          href="https://de.wikipedia.org/wiki/Unity_(Spiel-Engine)"
+          target="_blank"
+        >
+          Game Engine Unity</a
+        >
+        verwendet.
+      </p>
+      <a
+        href="https://de.wikipedia.org/wiki/Unity_(Spiel-Engine)"
+        target="_blank"
+      >
+        <img
+          src="./media/Unity_logo.png"
+          alt="[Unity Logo]"
+          width="80px"
+          style="transform: scale(1.3, 1.3)"
+        />
+      </a>
+      <p>In Unity führe ich zunächst meinen Plan aus:</p>
+
+      <section>
+        <h2>1. Projekt erstellen</h2>
+        <p>
+          In Unity erstelle ich ein Projekt, es gibt 2D oder 3D Spiele. Ich
+          erstelle größtenteils 2D Spiele, nicht weil da wenig
+          <a href="https://de.wikipedia.org/wiki/Vektor" target="_blank"
+            >Vektoren</a
+          >-Berechnungen benötigt wird ... sondern ich weiß nicht!
+        </p>
+        <img
+          src="./media/Unity_create_project.png"
+          alt="[Unity Projekt erstellen]"
+          width="100%"
+        />
+        <p>
+          Unity braucht immer ein Stückchen Zeit, bis ein Projekt erstellt wird,
+          da es viele Pakete herunterlädt wie die Physik, UI, usw.
+        </p>
+        <img
+          src="./media/Unity_loading.png"
+          alt="[Unity Erstellung Ladung]"
+          width="50%"
+          style="margin-left: 25%"
+        />
+      </section>
+
+      <section>
+        <h2>2. Objekte erstellen, bzw. die Entwicklung</h2>
+        <p>
+          Ich erstelle dann die benötigten Objekte, die im Spiel benötigt
+          werden, beispielsweise den Spielcharakter. Zu dem Player füge ich dann
+          sogenannte "Components", also Komponenten für das Aussehen des
+          Spielers (Sprites), die Kollision (Hitbox), den Physikkörper
+          (Rigidbody) und eine selbst benutzerdefinierte Komponent, ein Script.
+          Darin programmiere ich mit der
+          <a
+            href="https://de.wikipedia.org/wiki/Integrierte_Entwicklungsumgebung"
+            target="_blank"
+            >IDE</a
+          >
+          <a href="https://code.visualstudio.com/" target="_blank"
+            >Visual Studio Code</a
+          >
+          die Funktionen in der
+          <a href="https://de.wikipedia.org/wiki/C-Sharp" target="_blank"
+            >Programmiersprache C#</a
+          >. Ein Beispielteil eines Playerscripts (nicht Komplett):
+        </p>
+        <div class="code">
+          <p>
+            //Jump <br />
+            if (Input.GetButtonDown("Jump") && isGrounded) { <br />
+            &emsp;rb.AddForce(new Vector2(0f, jumpForce * 2f),
+            ForceMode2D.Impulse);
+            <br />}
+          </p>
+        </div>
+        <p>
+          Zu weiteren Details werde ich nicht eingehen,
+          <strong>das wird zu viel!</strong> Ich gebe nur grobe Erzählungen.
+          Aber hier sind einige Bilder von meinen unfertigen Spielen:
+        </p>
+        <section class="gallery">
+          <img src="./media/Random_screenshot_1.png" alt="[Img1]" />
+          <img src="./media/Random_screenshot_2.png" alt="[Img2]" />
+          <img src="./media/Random_screenshot_3.png" alt="[Img3]" />
+          <img src="./media/Random_screenshot_4.png" alt="[Img4]" />
+          <img src="./media/Random_screenshot_5.png" alt="[Img5]" />
+          <img src="./media/Random_screenshot_6.png" alt="[Img6]" />
+        </section>
+        <p>
+          Für den UI (User Interface, bzw. die oberflächliche Grafik) füge ich
+          meist noch Post Processing hinzu, damit alles noch schöner aussieht.
+        </p>
+        <p>
+          Audio wie Sounds und Hintergrundmusik wird auch natürlich hinzugefügt.
+          Die Sounds generiere ich mit
+          <a href="https://www.bfxr.net/" target="_blank">Bfxr</a> und die
+          Hintergrundmusik besorge ich vom Internet oder versuche mir selbst
+          Musik zu erstellen.
+        </p>
+        <img
+          src="./media/Bfxr.png"
+          alt="[Bfxr Programm]"
+          width="50%"
+          style="margin-left: 25%"
+        />
+        <p>Ein Audio Exemplar wenn man eine Münze aufhebt:</p>
+        <audio controls>
+          <source src="./media/Pickup_coin.wav" type="audio/wav" />
+          [Ihr Browser unterstützt dieses Audio-Element nicht]
+        </audio>
+      </section>
+
+      <section>
+        <h2>3. Projekt Exportieren</h2>
+        <p>
+          Am Ende wird alles gebuilded und exportiert. Dann hat man ein fertiges
+          Spiel!
+        </p>
+      </section>
+
+      <div class="button">
+        <a href="page3.html">Weiter zur Veröffentlichung</a>
+      </div>
+    </main>
+
+    <footer>
+      <p>
+        <a
+          rel="license"
+          href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de"
+          target="_blank"
+        >
+          Copyright (cc)
+        </a>
+        | Maexchenoo9 | <a href="sources.html">Quellen</a> |
+        <a href="https://maexchenoo9.itch.io" target="_blank">maexchenoo9.itch.io</a> |
+        Version 0.4 | 2023
+      </p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,99 @@
+html, body {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+body {
+  font-family: "Verdana", sans-serif;
+  background-image: url("https://assets-global.website-files.com/5c42261c944a374a81ee6a68/5c75ad7806591038488b296b_CVOHero.jpg");
+  background-position: center top;
+  background-size: cover;
+  margin: 0;
+  color: white;
+}
+
+body .cover {
+  background-color: #0003;
+  width: 100%;
+  height: 100%;
+}
+
+a {
+  color: darkblue;
+  text-decoration: none;
+}
+
+.title {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.description {
+  padding: 30px;
+  text-align: center;
+  border: 4px solid white;
+  margin: 30px 100px;
+  background-color: #000a;
+}
+
+.video-gallery {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.video {
+  width: 400px;
+  height: 300px;
+  margin: 30px;
+  border: 5px solid #fff;
+}
+
+.video .thumbnail {
+  width: 100%;
+  height: 100%;
+}
+
+/* FOOTER NAVIGATION */
+
+nav {
+  background-color: #fff;
+}
+
+nav li {
+  margin: 0;
+  padding: 0 10px;
+  display: inline;
+}
+
+nav ul {
+  display: inline;
+}
+
+.contact-button {
+  float: right;
+}
+
+.contact-button a {
+  cursor: pointer;
+  margin-right: 30px;
+  padding: 8px 18px;
+  border: 1px solid darkblue;
+  position: relative;
+}
+
+a:hover {
+  color: darkcyan;
+}
+
+nav a {
+  height: 60px;
+  line-height: 60px;
+  color: darkblue;
+  text-decoration: none;
+}

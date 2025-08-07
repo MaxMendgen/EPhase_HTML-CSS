@@ -1,0 +1,25 @@
+/*
+  Colorpalette:
+  #F3F3F3
+  #C5E898
+  #29ADB2
+  #0766AD
+*/
+
+body {
+  color: #F3F3F3;
+  background-color: #0766AD;
+  font-family: Lato, Arial;
+  text-align: center;
+  padding: 15px;
+  font-size: 20pt;
+}
+
+.box {
+  border: 10px double #0766AD;
+  width: 80%;
+  padding: 10px;
+  margin: auto;
+  background-color: #29ADB2;
+}
+
